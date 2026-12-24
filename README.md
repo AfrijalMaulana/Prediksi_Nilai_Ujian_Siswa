@@ -30,11 +30,11 @@ Aplikasi ini merupakan sistem prediksi nilai ujian siswa berdasarkan faktor bela
 1. Pastikan Python sudah terinstal.
 2. Clone repository:
 
-   `git clone URL_REPOSITORY`
+   `git clone https://github.com/AfrijalMaulana/Prediksi_Nilai_Ujian_Siswa.git`
 
 3. Masuk ke folder proyek:
 
-   `cd NAMA_REPOSITORY`
+   `cd Prediksi_Nilai_Ujian_Siswa`
 
 4. Instal library:
 
